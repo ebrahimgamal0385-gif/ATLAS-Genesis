@@ -1,5 +1,5 @@
 # ATLAS-Genesis
-my Git Hub learning journy
+My Git Hub learning journy
 
 
 
